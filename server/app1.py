@@ -9,7 +9,7 @@ initialize_app(cred, {
 })
 
 # OpenRouter API key & model
-OPENROUTER_API_KEY = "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"
+OPENROUTER_API_KEY = "openrouterkey_goes_here"
 OPENROUTER_MODEL = "anthropic/claude-3.5-sonnet"  # stable, supported model
 
 # ===== Optional SMS Alert (Uncomment if needed) =====
